@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#081a66">
+<title>Who Stands With Iran</title>
+<meta name="description" content="A map of politicians and officials around the world who have publicly stood with the people of Iran and their struggle for freedom.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23081a66'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23facc15'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#map-section" data-i18n="skip">Skip to the map</a>
+
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="brand" href="#top" aria-label="Who Stands With Iran">
+      <span class="sun" aria-hidden="true"></span>
+      <span class="brand-text" data-i18n="brand">Who Stands With Iran</span>
+    </a>
+    <nav class="bar-nav" aria-label="Sections">
+      <a href="#map-section" data-i18n="navMap">Map</a>
+      <a href="#prince" data-i18n="navPrince">Crown Prince</a>
+      <a href="#directory" data-i18n="navDir">Directory</a>
+      <a href="#about" data-i18n="navAbout">About</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="fa" aria-pressed="false">فا</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero wrap">
+    <p class="eyebrow" data-i18n="eyebrow">For Iranians around the world</p>
+    <h1 data-i18n="h1">Know who stands with you.</h1>
+    <p class="lede" data-i18n="lede">Politicians and officials who have publicly supported the people of Iran and their struggle for freedom — country by country, in their own words. Find the ones who represent you, and support them back.</p>
+    <dl class="stats" id="stats"></dl>
+  </section>
+
+  <section class="wrap" id="map-section" aria-labelledby="map-h">
+    <div class="section-head">
+      <h2 id="map-h" data-i18n="mapH">The map</h2>
+      <p data-i18n="mapSub">Select a highlighted country or a region pin to see who spoke up there.</p>
+    </div>
+    <div class="map-grid">
+      <div class="map-card glass">
+        <div class="map-tools">
+          <div class="chips" id="views" role="group" aria-label="Map view"></div>
+          <div class="zoom">
+            <button type="button" id="zin" aria-label="Zoom in">+</button>
+            <button type="button" id="zout" aria-label="Zoom out">−</button>
+          </div>
+        </div>
+        <div class="map-stage" id="stage">
+          <svg id="map" role="group" aria-label="World map" preserveAspectRatio="xMidYMid meet"></svg>
+          <div class="tip" id="tip" hidden></div>
+        </div>
+        <ul class="legend">
+          <li><span class="sw sw-has"></span><span data-i18n="legHas">Support recorded</span></li>
+          <li><span class="sw sw-iran"></span><span data-i18n="legIran">Iran</span></li>
+          <li><span class="sw sw-pin"></span><span data-i18n="legPin">State or region</span></li>
+        </ul>
+      </div>
+      <aside class="panel glass" id="panel" aria-live="polite" tabindex="-1"></aside>
+    </div>
+  </section>
+
+  <section class="wrap" id="prince" aria-labelledby="prince-h">
+    <div class="prince glass">
+      <div class="prince-main">
+        <p class="eyebrow" data-i18n="prEyebrow">A life devoted to a free Iran</p>
+        <h2 id="prince-h" data-i18n="prH">Crown Prince Reza Pahlavi</h2>
+        <p data-i18n="prP1">For more than four decades, Crown Prince Reza Pahlavi has devoted his life to one cause: a free Iran whose people decide their own future. He has carried the voice of Iranians to parliaments, governments and the public around the world, and much of the support recorded on this page answers that call.</p>
+        <p data-i18n="prP2">His goal is a national, secular and democratic state in place of the Islamic Republic. When the 2026 Freedom Prize was awarded to the Iranian nation in Frankfurt, he accepted it in trust, on the nation’s behalf.</p>
+        <div class="words" id="words"></div>
+      </div>
+      <div class="prince-side">
+        <h3 data-i18n="cpH">We are taking Iran back</h3>
+        <p data-i18n="cpP">“Iran ra pas migirim” is the national campaign led by the Crown Prince. Its website, in Persian, has campaign news, plans for the transition and for rebuilding Iran, and ways to join in or support the work.</p>
+        <a class="btn btn-gold" href="https://iranopasmigirim.com/" target="_blank" rel="noopener noreferrer"><span dir="ltr">iranopasmigirim.com ↗</span></a>
+        <div id="events-box">
+          <div class="grp" data-i18n="evH">Coming up</div>
+          <div id="events"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="directory" aria-labelledby="dir-h">
+    <div class="section-head">
+      <h2 id="dir-h" data-i18n="dirH">Directory</h2>
+      <p data-i18n="dirSub">Everyone on the map, grouped by country.</p>
+    </div>
+    <div class="dir-tools">
+      <label class="search">
+        <span class="vh" data-i18n="searchLabel">Search by name, country, party or role</span>
+        <input type="search" id="q" autocomplete="off" spellcheck="false" placeholder="Search by name, country, party or role">
+      </label>
+      <div class="chips" id="types" role="group" aria-label="Filter"></div>
+    </div>
+    <div id="dir"></div>
+    <p class="empty" id="empty" hidden data-i18n="empty">No one matches that search.</p>
+  </section>
+
+  <section class="wrap about" id="about" aria-labelledby="about-h">
+    <div class="section-head"><h2 id="about-h" data-i18n="aboutH">About this page</h2></div>
+    <div class="about-grid">
+      <div class="glass about-card">
+        <h3 data-i18n="a1h">Where the information comes from</h3>
+        <p data-i18n="a1p">Every entry is taken from a public post of the official Telegram channel of Prince Reza Pahlavi’s communications office (@RezaPahlaviComms), published between 4 October and 24 December 2026. Each entry links to the post it came from.</p>
+      </div>
+      <div class="glass about-card">
+        <h3 data-i18n="a2h">What being listed means</h3>
+        <p data-i18n="a2p">A person is listed because the channel reported a public statement or gesture of support, such as wearing the Lion and Sun ribbon, or a meeting. Entries marked “Meeting” record that a meeting took place, not a quoted statement. Being listed does not mean the person endorses this page. Titles are given as they were on the date of the post.</p>
+      </div>
+      <div class="glass about-card">
+        <h3 data-i18n="a3h">Translations and photos</h3>
+        <p data-i18n="a3p">The posts are in Persian; the English text is an unofficial translation, and the original wording is shown beside it. Portraits come from Wikimedia Commons under the free licences credited on each profile.</p>
+      </div>
+    </div>
+    <details class="credits glass">
+      <summary data-i18n="creditsH">Photo credits</summary>
+      <ul id="credits"></ul>
+    </details>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p data-i18n="foot">An independent, volunteer-made page. Not affiliated with any person, party or office listed here.</p>
+    <p class="motto" data-i18n="motto">Light will prevail over darkness.</p>
+  </div>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dlg-name">
+  <button type="button" class="dlg-x" id="dlg-x" aria-label="Close">×</button>
+  <div id="dlg-body"></div>
+</dialog>
+
+<noscript><p class="noscript">This page needs JavaScript to draw the map.</p></noscript>
+<script src="map.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
